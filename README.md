@@ -4,6 +4,7 @@ AI-powered side-by-side comparison of any two YouTube channels.
 Enter two channel URLs → get engagement metrics, content analysis, and AI strategy suggestions.
 
 ---
+Demo vedio link : https://youtu.be/KTy7C7TJs_U?si=HGeqXAVOb4E_ZWrf
 
 ## Tech Stack
 
